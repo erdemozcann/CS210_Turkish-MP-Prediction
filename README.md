@@ -45,3 +45,11 @@ python save_my_jsons.py
 python to_csv_file.py
 ```
 * There is a Jupyter notebook present in this repository, that may be used for exploratory data analysis, trying different classifier models, etc.
+
+## Contributors
+
+- Erdem Özcan  
+- Kanat Özgen
+- Alperen Davran
+- Demirhan Kadir İzer
+- Alp Yılmaz
